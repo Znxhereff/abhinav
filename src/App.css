@@ -1,0 +1,25 @@
+.app {
+  min-height: 100vh;
+  position: relative;
+}
+
+section {
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 40px 16px;
+  }
+}
